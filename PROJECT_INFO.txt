@@ -1,0 +1,8 @@
+ساجد - Android Java
+Package: com.sajid.app
+Features:
+- Running Calculator (distance, duration, weight -> speed km/h, pace min/km, calories, cumulative history) with distinct warm orange button.
+- Breathing: inhale 4s, hold 2s, exhale 6s.
+- Electronic Tasbeeh counter.
+- Manual muscle selection: jaw, chest, arms, legs/feet.
+- Daily reminder notifications with user-selected time.
